@@ -3,6 +3,41 @@
   "protocol": "RetailLegends-PreOpen-SHA256-Chain-v1",
   "reveal_delay_days": 30,
   "github_repo_url": "https://github.com/costeffic/signal-audit-log",
-  "updated_utc": "2026-12-07T18:22:17Z",
-  "entries": []
+  "updated_utc": "2026-12-08T03:12:47Z",
+  "entries": [
+    {
+      "seq": 1,
+      "revision": 1,
+      "session": "2026-12-08",
+      "as_of": "2026-12-07",
+      "committed_utc": "2026-12-08T03:11:12Z",
+      "committed_et": "Dec 7, 2026, 10:11 PM EST",
+      "market_open_utc": "2026-12-08T14:30:00Z",
+      "pre_open_lead_hours": 11.31,
+      "pre_open_verified": true,
+      "models_count": 9,
+      "models": [
+        "COLOSSUS (Big7)",
+        "TEMPEST (Chaikin Volatility)",
+        "BRUTUS (Force Index)",
+        "ASHI (Heikin-Ashi)",
+        "ORACLE (Historical Volatility)",
+        "WARDEN (Keltner Channel)",
+        "JANUS (Pivot Points)",
+        "VANTA (V10r)",
+        "KAISER (V12)"
+      ],
+      "payload_sha256": "2e5382d3b9e6ce23d4dc16206e2e6e48a59fefd5e50f902aa618687add4f493c",
+      "prev_chain_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "chain_sha256": "250be0d6e2dc09b3fb7d17a6aa77d98e05b1cd7d0cb9581ee1fe4e5fdb7c4090",
+      "reveal_after": "2027-01-07",
+      "status": "sealed",
+      "github_commit_sha": "640212d10e03abefdef1d9d8d96050082666deea",
+      "github_commit_url": "https://github.com/costeffic/signal-audit-log/commit/640212d10e03abefdef1d9d8d96050082666deea",
+      "github_ledger_path": "commitments/2026-12-08.json",
+      "github_reveal_path": "reveals/2026-12-08.json",
+      "github_reveal_url": "",
+      "revealed_utc": ""
+    }
+  ]
 }
