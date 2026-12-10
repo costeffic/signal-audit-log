@@ -1,0 +1,30 @@
+{
+  "seq": 5,
+  "revision": 1,
+  "session": "2026-12-11",
+  "as_of": "2026-12-10",
+  "committed_utc": "2026-12-10T23:04:42Z",
+  "committed_et": "Dec 10, 2026, 6:04 PM EST",
+  "market_open_utc": "2026-12-11T14:30:00Z",
+  "pre_open_lead_hours": 15.42,
+  "pre_open_verified": true,
+  "models_count": 9,
+  "models": [
+    "COLOSSUS (Big7)",
+    "TEMPEST (Chaikin Volatility)",
+    "BRUTUS (Force Index)",
+    "ASHI (Heikin-Ashi)",
+    "ORACLE (Historical Volatility)",
+    "WARDEN (Keltner Channel)",
+    "JANUS (Pivot Points)",
+    "VANTA (V10r)",
+    "KAISER (V12)"
+  ],
+  "payload_sha256": "55bcfe7102804df30d9173eab6e01620e6e46aa72cd596bf1aacd45fd8bc8861",
+  "prev_chain_sha256": "1b15acdaf69d62d5828b98590d93207e5aeed8288b95b5908b7fc61bd4cba636",
+  "chain_sha256": "afa1aa4b5b9dcf6a4cbc3511d2e13c0e5df2a50862905d436213719b834ac9a3",
+  "reveal_after": "2027-01-10",
+  "status": "sealed",
+  "github_ledger_path": "commitments/2026-12-11.json",
+  "github_reveal_path": "reveals/2026-12-11.json"
+}
