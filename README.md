@@ -4,7 +4,7 @@ Official third-party immutable timestamp mirror for **[Retail Legends (costeffic
 
 ## Purpose
 
-Every US trading evening — before **10:00 pm New York time** and more than 11 hours before the next **9:30 am ET** market open — Retail Legends seals all nine systematic equity models' next-session orders, open positions, and standby lists into a single salted canonical JSON document and commits its **SHA-256 hash** to this public repository.
+Every US trading evening — before **10:00 pm New York time** and more than 11 hours before the next **9:30 am ET** market open — Retail Legends seals its active proprietary US equity engines' next-session orders, open positions, and standby lists into a single salted canonical JSON document and commits its **SHA-256 hash** to this public repository.
 
 Because GitHub records independent third-party commit timestamps and each entry hash-chains to the prior day (`chain_sha256`), it is mathematically impossible to backdate signals, edit past calls after the market opens, or silently delete losing sessions.
 
