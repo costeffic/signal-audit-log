@@ -1,0 +1,24 @@
+{
+  "seq": 7,
+  "revision": 1,
+  "session": "2026-12-14",
+  "as_of": "2026-12-11",
+  "committed_utc": "2026-12-12T14:10:27Z",
+  "committed_et": "Dec 12, 2026, 9:10 AM EST",
+  "market_open_utc": "2026-12-14T14:30:00Z",
+  "pre_open_lead_hours": 48.33,
+  "pre_open_verified": true,
+  "models_count": 3,
+  "models": [
+    "COLOSSUS (Big7)",
+    "VANTA (V10r)",
+    "KAISER (V12)"
+  ],
+  "payload_sha256": "915e14c535819e4dbe320904654bab7ac13e9b7090e4b790c6ad3aef12dab55c",
+  "prev_chain_sha256": "546ce4b1fd6a0bf4177258fecaee95e14dbdef4ce5a799a3b27aadd92f00e9ff",
+  "chain_sha256": "ed49f6d8c013344d26524c0f468070d586bdbbece87888c9b626879aeb9f5c8e",
+  "reveal_after": "2027-01-13",
+  "status": "sealed",
+  "github_ledger_path": "commitments/2026-12-14.json",
+  "github_reveal_path": "reveals/2026-12-14.json"
+}
